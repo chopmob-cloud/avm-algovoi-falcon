@@ -137,3 +137,11 @@ This repository is one of a set of AlgoVoi projects for Algorand and Voi settlem
 
 Apache-2.0 for the TypeScript. See `LICENSE` and `NOTICE`. The WASM binary's
 license is separate (see above).
+
+## Related
+
+<!-- related:begin -->
+- [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts argued from Algorand and Voi state proofs
+- [`avm-proofpack`](https://github.com/chopmob-cloud/avm-proofpack): portable, offline-verifiable transaction evidence in Python
+- [`algovoi-substrate-pqc`](https://github.com/chopmob-cloud/algovoi-substrate-pqc): the substrate-author layer for JCS plus PQC integration
+<!-- related:end -->
