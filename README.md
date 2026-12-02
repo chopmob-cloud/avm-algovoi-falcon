@@ -141,7 +141,14 @@ license is separate (see above).
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **algorand** category — [browse the algorand category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aalgorand).
+
 - [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts argued from Algorand and Voi state proofs
 - [`avm-proofpack`](https://github.com/chopmob-cloud/avm-proofpack): portable, offline-verifiable transaction evidence in Python
 - [`algovoi-substrate-pqc`](https://github.com/chopmob-cloud/algovoi-substrate-pqc): the substrate-author layer for JCS plus PQC integration
+- [`avm-ac2`](https://github.com/chopmob-cloud/avm-ac2): AC2 consent bound to an avm-mesh settlement: proof of who authorised a transaction, on Algorand and Voi
+- [`avm-algo-voi-bridge`](https://github.com/chopmob-cloud/avm-algo-voi-bridge): Algorand to VOI Mainnet Bridge
+- [`avm-effectproof`](https://github.com/chopmob-cloud/avm-effectproof): Application-effect proofs for Algorand and Voi
+- [`avm-hbar-bridge-relayer`](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer): Algorand ↔ Hedera treasury-model bridge relayer
+- [`avm-proofpack-ts`](https://github.com/chopmob-cloud/avm-proofpack-ts): Offline Algorand and Voi consensus verification primitives in TypeScript
 <!-- related:end -->
